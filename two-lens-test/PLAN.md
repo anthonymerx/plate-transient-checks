@@ -14,7 +14,7 @@ Anthony Mercer works alone with public data. AI (Claude) writes code and text un
 
 **What is claimed.** VASCO lists over 100,000 one-time spots on Palomar plates [2]. Critics see flaws [3]. Busko found 11 spots on Hamburg plates that share the blur of nearby stars [1].
 
-**Others with the same idea.** The method is not new. Hill [4] froze a test of 1,321 twin pairs from Heidelberg, about 20 times our coverage, with results due on 1 April 2027. Cann [5] registered one for the Bamberg patrol cameras. Sharda [6] reports no flash on 228 Heidelberg plates, but on small areas: the limit, 0.16 to 0.19 flashes per square degree and hour, lies above Busko's rate of 0.024. Our test adds another observatory and other lenses, asks about the rate itself, and can be checked by one person on one computer.
+**Others with the same idea.** The method is not new. Hill [4] froze a test of 1,321 twin pairs from Heidelberg, about 20 times our coverage, with results due on 1 April 2027. Cann [5] registered one for the Bamberg patrol cameras. Sharda [6] reports no flash on 228 Heidelberg plates, but on small areas: the limit, 0.16 to 0.19 flashes per square degree and hour, lies above Busko's rate of 0.024. Three other plans for this contest come close. Haqq Misra [8] includes 114 pairs from two different Hamburg telescopes, among them the Lippert astrograph. Valle [9] looks for confirmation on twin plates from Heidelberg. Carman [10] tests Hamburg plates, Lippert included, against Earth's shadow. We found nobody who compares the lenses of the Lippert astrograph with each other. Our test adds that, asks about the rate itself, and can be checked by one person on one computer.
 
 **H1 (primary).** Points brighter than magnitude 14 that are on both plates, and are no known object, outnumber chance.
 
@@ -126,3 +126,6 @@ No budget. The archive's database is often full, so downloads take days to weeks
 5. Cann 2026, [osf.io/ys87q](https://osf.io/ys87q).
 6. Sharda 2026, [doi:10.5281/zenodo.25451744](https://doi.org/10.5281/zenodo.25451744).
 7. APPLAUSE DR4, [doi:10.17876/plate/dr.4](https://doi.org/10.17876/plate/dr.4).
+8. Haqq Misra 2026, [ResearchHub proposal 33127](https://www.researchhub.com/proposal/33127/known-answers-first-pre-sputnik-flashes-on-the-hamburg-plates).
+9. Valle 2026, [ResearchHub proposal 33145](https://www.researchhub.com/proposal/33145/strict-selection-and-dual-scan-verification-of-transient-candidates-in-european-plate-archives-before-1957).
+10. Carman 2026, [ResearchHub proposal 33947](https://www.researchhub.com/proposal/33947/is-there-an-earth-shadow-deficit-on-pre-sputnik-plates-outside-palomar-a-pre-registered-test-on-the-heidelberg-bruce-plates-19001929-replicated-on-hamburg-bergedorf).

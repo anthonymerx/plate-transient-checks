@@ -58,6 +58,8 @@ If the affected plates were like the others in their collection, a zero would co
 
 **Cause.** The archive's software is public. In [PyPlate](https://github.com/astrotuvi/pyplate), the step that converts sidereal time already searches forward from noon of the logged date. A step before it adds a day for times after midnight, without checking the kind of clock. Running that function on 2,000 exposures from five collections gives the archive's own times for 1,988 of them. With the extra step skipped for sidereal clocks, all 2,000 fall in the logged night. Reported on 21 December as [issue 10](https://github.com/astrotuvi/pyplate/issues/10).
 
+**Found more than once.** After publishing this note we read Jeffrey Valle's [plan](https://www.researchhub.com/proposal/33145/strict-selection-and-dual-scan-verification-of-transient-candidates-in-european-plate-archives-before-1957) for Project Lost Light, posted on 29 October 2026. On 22 December it said that exposures APPLAUSE dates one sidereal day late are moved back to the right night, and that this was tested on asteroids. We do not know when that line was added. We had no contact and did not know of it.
+
 ## Using the plates
 
 [affected.csv](results/affected.csv) lists every exposure with the archive's time and the time for the logged night. The difference is 23 hours 56 minutes, because a given sidereal time comes four minutes earlier each day. Check the clock before correcting: this applies only where the log used sidereal time.
