@@ -2,3 +2,6 @@
 __pycache__/
 *.py[cod]
 palomar-transient-audit/data/raw/
+two-lens-test/data/*
+!two-lens-test/data/plates.csv
+!two-lens-test/data/solutions.csv

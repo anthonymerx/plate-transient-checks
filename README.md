@@ -2,13 +2,14 @@
 
 **Anthony Mercer** · Research notes · 21 December 2026 · Not peer reviewed
 
-Photographic plates from the 1950s show star-like spots that later surveys do not. Some researchers link them to nuclear tests, to UFO reports or to objects in orbit before Sputnik. Every such link rests on knowing **which night a plate was taken**. These three notes check the dates, and then what is left of the claims.
+Photographic plates from the 1950s show star-like spots that later surveys do not. Some researchers link them to nuclear tests, to UFO reports or to objects in orbit before Sputnik. Every such link rests on knowing **which night a plate was taken**. Three notes check the dates, and then what is left of the claims. The fourth is the plan of a new test.
 
 | Note | Result |
 | --- | --- |
 | [Dates in the APPLAUSE archive](applause-date-check/README.md) | 5,149 exposures on 3,126 German plates are dated one day late. Asteroids on the plates confirm the logged night 15 times and the archive's date never. The cause is one step in the archive's public software, [reported here](https://github.com/astrotuvi/pyplate/issues/10). [List with corrected times](applause-date-check/results/affected.csv). |
 | [Palomar transients and UFO reports](palomar-transient-audit/README.md) | The link to UFO reports is unproven (p = 0.06), and the published tests also find links after the reports are shifted by weeks or years. The authors' reply to their critics joined two calendars. The link to magnetic storms mostly follows the telescope's schedule. |
-| [Transients on Hamburg plates](hamburg-transient-check/README.md) | We expected them to be second images of bright stars from a bumped telescope. No single shift fits. Eight of the 12 plate dates are a day late. |
+| [Transients on Hamburg plates](hamburg-transient-check/README.md) | We expected them to be second images of bright stars from a bumped telescope. No single shift fits. Eight of the 12 plate dates are a day late. No other plate we found can confirm the flashes. |
+| [Two-lens test](two-lens-test/README.md) | Plan, written before the test. Plates taken through two lenses at once can tell flashes from flaws. On 14 practice pairs, all 14 points seen by both lenses are known objects. |
 
 None of this shows what the spots are.
 
