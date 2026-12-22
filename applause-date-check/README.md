@@ -45,7 +45,16 @@ Five collections have the full error. In the other five, exposures that run thro
 | Affected plates | 41 | **15** | **0** |
 | Unaffected plates | 8 | 7 | 2 |
 
-For unaffected plates the logged night and the archive agree, and the second position is a day off on purpose. A random position on an affected plate gives a match about 1% of the time. The 15 detections are nine different asteroids, all within 8 arcseconds of the prediction. The other 26 plates show nothing at either place and decide nothing. All 15 come from collections 110 and 111. Only one affected plate of 107 qualified, with no detection, and none of 108 or 109. For those the evidence is the neighbor test. [All plates](results/asteroids.csv)
+For unaffected plates the logged night and the archive agree, and the second position is a day off on purpose. A random position on an affected plate gives a match about 1% of the time. The 15 detections are nine different asteroids, all within 8 arcseconds of the prediction. The other 26 plates show nothing at either place and decide nothing. All 15 come from collections 110 and 111. Only one affected plate of 107 qualified, with no detection, and none of 108 or 109. For those three the evidence is the neighbor test, and for 108 also the next one. [All plates](results/asteroids.csv)
+
+**Test on someone else's measurements** (added after the result). In October 2026 Damian Faye [measured plate clocks](https://github.com/damianfye/applause-plate-clocks) from asteroids on some 3,600 APPLAUSE plates. That project found other errors, such as Tautenburg plates that are one hour off. It looks up to three hours either side of the archive's time, so a plate dated a day late should give it no clock. In the five collections it expected an asteroid on 117 plates:
+
+| | Plates | Clock measured |
+| --- | ---: | ---: |
+| On our list of affected plates | 40 | **0** |
+| Not on the list | 77 | 22 |
+
+If the affected plates were like the others in their collection, a zero would come up about once in 50,000 times. Most of this comes from collections 108 (0 of 15 against 13 of 48) and 111 (0 of 14 against 7 of 15). So 108 now has support from the sky as well. The two groups differ in age and exposure, which could explain part of the gap.
 
 **Cause.** The archive's software is public. In [PyPlate](https://github.com/astrotuvi/pyplate), the step that converts sidereal time already searches forward from noon of the logged date. A step before it adds a day for times after midnight, without checking the kind of clock. Running that function on 2,000 exposures from five collections gives the archive's own times for 1,988 of them. With the extra step skipped for sidereal clocks, all 2,000 fall in the logged night. Reported on 21 December as [issue 10](https://github.com/astrotuvi/pyplate/issues/10).
 
@@ -67,6 +76,7 @@ python fetch.py     # only if data/ is missing: ten small queries, the archive i
 python dates.py     # writes the tables in results/
 python test_dates.py
 python asteroids.py 65812 69878     # checks two of the plates again
+python outside_check.py     # compares the list with Faye's clocks
 ```
 
 Python 3.12 with NumPy, pandas and Astropy. Data: APPLAUSE DR4, [doi:10.17876/plate/dr.4](https://doi.org/10.17876/plate/dr.4). AI assisted with the analysis.

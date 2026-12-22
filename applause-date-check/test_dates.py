@@ -47,6 +47,14 @@ class Dates(unittest.TestCase):
         self.assertEqual((hits.name.nunique(), set(hits.collection)), (9, {110, 111}))
         self.assertLess(hits.night_distance.max(), 8)
 
+    def test_chance_of_no_clock(self):
+        """Hypergeometric by hand: 1 late plate and 1 other with one clock between them gives 1/2 per collection."""
+        from outside_check import chance_of_none
+        t = pd.DataFrame({"late_plates": [1, 1], "late_with_clock": [0, 0], "other_plates": [1, 1], "other_with_clock": [1, 1]})
+        self.assertAlmostEqual(chance_of_none(t), .25)
+        t.loc[0, "late_with_clock"], t.loc[0, "other_with_clock"] = 1, 0     # same total, so the same chance
+        self.assertAlmostEqual(chance_of_none(t), .25)
+
     def test_example_plates(self):
         d, _ = D.load(107)
         a, b = (d[d.plate_id == p].iloc[-1 if p == "62954" else 0] for p in ("62954", "62955"))

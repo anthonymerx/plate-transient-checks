@@ -41,6 +41,8 @@ def predicted(plate, start):
     text = fetch("https://ssp.imcce.fr/webservices/skybot/api/conesearch.php",
                  {"-ep": f"{jd:.6f}", "-ra": plate.ra, "-dec": plate.dec, "-rd": 3.0, "-mime": "text",
                   "-output": "basic", "-loc": "675", "-filter": 0, "-objFilter": "100", "-refsys": "EQJ2000"}).decode()
+    if text and not text.startswith("# Flag: 1"):       # a failed search arrives as an ordinary page, an empty field as an empty one
+        raise ValueError("SkyBoT failed: " + text[:120])
     rows = [[c.strip() for c in s.split("|")] for s in text.splitlines() if s and s[0] != "#"]
     rows = sorted((r for r in rows if len(r) > 6 and r[5]), key=lambda r: float(r[5]))
     return [r for r in rows if float(r[5]) <= FAINTEST][:PER_DATE]
