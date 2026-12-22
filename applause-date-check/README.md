@@ -69,4 +69,4 @@ python test_dates.py
 python asteroids.py 65812 69878     # checks two of the plates again
 ```
 
-Python 3.12 with NumPy, pandas and Astropy. Data: APPLAUSE DR4, [doi:10.17876/plate/dr.4](https://doi.org/10.17876/plate/dr.4). Analysis by AI (Claude) for the author.
+Python 3.12 with NumPy, pandas and Astropy. Data: APPLAUSE DR4, [doi:10.17876/plate/dr.4](https://doi.org/10.17876/plate/dr.4). AI assisted with the analysis.

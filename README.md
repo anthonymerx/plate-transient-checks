@@ -18,7 +18,7 @@ Check whether the plate is in [affected.csv](applause-date-check/results/affecte
 
 ## How the notes were made
 
-Test plans were written before the results, and each folder keeps its plan. Checks added later are marked. Failed ideas are reported. AI (Claude) carried out much of the analysis, code and writing for the author. Corrections are welcome as issues.
+Test plans were written before the results, and each folder keeps its plan. Checks added later are marked. Failed ideas are reported. AI assisted with the analysis, implementation and writing. Corrections are welcome as issues.
 
 Each folder has its own instructions and tests. They need Python 3.12. The [requirements](palomar-transient-audit/requirements.txt) of the Palomar note cover all three.
 

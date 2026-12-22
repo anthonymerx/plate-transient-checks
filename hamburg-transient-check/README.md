@@ -47,4 +47,4 @@ python shift.py      # the test
 python control.py    # planted shifts and looser limits
 ```
 
-Stars are from Gaia DR3 and Tycho-2 through VizieR, saved in `stars_63054.csv` and `stars_63501.csv`. Analysis by AI (Claude) for the author.
+Stars are from Gaia DR3 and Tycho-2 through VizieR, saved in `stars_63054.csv` and `stars_63501.csv`. AI assisted with the analysis.
