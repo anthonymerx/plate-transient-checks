@@ -60,7 +60,7 @@ We do not use the archive's score for "star or defect". On the 28 tuning plates 
 
 | Outcome | Reading |
 | --- | --- |
-| H1 passes | Light from the sky made these points. It does not say what they were. |
+| H1 passes | Light from the sky made these points. It does not say what they were. A meteor flying straight at the camera would also leave a point, but far fewer than one in a million is aimed that well. |
 | H1 fails, limit below one tenth of Busko's rate | Flashes like Busko's were at least ten times rarer in 1914 to 1934, or those on Busko's plates are not flashes. |
 | H1 fails, limit above that | Undecided. |
 
@@ -68,6 +68,7 @@ We do not use the archive's score for "star or defect". On the 28 tuning plates 
 
 - Flashes fainter than about magnitude 14 on an hour's exposure. Most of the Palomar spots are fainter.
 - Changes between 1934 and the 1950s.
+- Lights closer than about 40 kilometers, if the lenses stood a meter apart (we have not found the exact distance). Such a light falls on different places on the two plates, more than our 5 arcseconds apart. So balloons and other things low in the air are missed.
 - Flashes that lie on a known star. About 2% of the sky is lost this way on the first pair.
 
 ## 4. Pilot data
