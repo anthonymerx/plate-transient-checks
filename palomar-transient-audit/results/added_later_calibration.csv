@@ -1,0 +1,13 @@
+check,quantity,value
+"recovery ratio, six random dates",share with ratio at least 3.09,0.0078
+"recovery ratio, six random dates",share with rank-sum p at most 0.00066,0.0538
+"recovery ratio, six random dates",share with rank-sum p < 0.05,0.1856
+"Kp dose-response, shifted Kp series",observed Z,-3.1276
+"Kp dose-response, shifted Kp series",share with |Z| > 1.96,0.321
+"Kp dose-response, shifted Kp series",share with |Z| at least as large as observed,0.0841
+reports on corrected evenings,"Spearman rho, same date",0.1822
+reports on corrected evenings,mean rho at offsets of 1 to 30 days,0.1426
+reports on corrected evenings,largest rho at offsets of 1 to 30 days,0.2189
+reports on corrected evenings,share of offsets of 1 to 30 days with rho at least as large,0.15
+"reports on corrected evenings, shifted series",share with |rho| at least as large,0.0517
+"reports on corrected evenings, shifted series",share with rho at least as large,0.0228

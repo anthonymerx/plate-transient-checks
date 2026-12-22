@@ -1,0 +1,6 @@
+statistic,published,recomputed
+"Spearman, dates with a transient","rho 0.138, p 0.015, n 310","rho 0.138, p 0.015, n 309"
+"Negative binomial, all days, dispersion fixed at 1","beta 0.081, SE 0.006, p < 0.001","beta 0.081, SE 0.005, p 2.2e-49"
+"Same model, dispersion estimated",not reported,"beta 0.082, SE 0.049, p 0.094, dispersion 62.5"
+Combined nuclear and report score,"beta 1.073, SE 0.0834, p < 0.001","beta 0.537, SE 0.0414, p 2.2e-38"
+"Same score, dispersion estimated",not reported,"beta 0.539, SE 0.347, p 0.120, dispersion 62.6"

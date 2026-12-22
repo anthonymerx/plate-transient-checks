@@ -1,0 +1,9 @@
+quantity,value
+offsets tried,2629.0
+"Spearman p < 0.05, share of offsets",0.2822
+Spearman rho at least as large as observed (one-sided),0.0609
+Spearman |rho| at least as large as observed,0.1506
+"negative binomial p < 0.05, share of offsets",0.7957
+"negative binomial p < 0.001, share of offsets",0.6786
+negative binomial beta at least as large as observed (one-sided),0.0042
+negative binomial |beta| at least as large as observed,0.051

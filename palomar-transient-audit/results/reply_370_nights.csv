@@ -1,0 +1,6 @@
+comparison,nights,in_window,in_window_with_transient,pct_in,outside,outside_with_transient,pct_out,one_tailed_p,note
+"reply as published: 72.8% outside, 84.2% inside, p 0.046",370,57,48,84.2,313,228,72.8,0.0457,evening dates joined to plate-list dates
+"both sides on evening dates, all red plates",368,57,52,91.2,311,255,82.0,0.0568,
+"both sides on UT dates, all red plates",368,50,46,92.0,318,262,82.4,0.0592,
+"evening dates, nights with a plate reaching the northern sky",311,52,52,100.0,259,255,98.5,0.4791,
+"UT dates, nights with a plate reaching the northern sky",312,46,46,100.0,266,262,98.5,0.5266,

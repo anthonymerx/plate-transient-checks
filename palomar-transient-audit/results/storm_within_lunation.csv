@@ -1,0 +1,3 @@
+test,nights,lunations,informative_lunations,slope,se_clustered,ci_low,ci_high,p_perm,detectable_80
+"log transients on peak Kp (0-2 days before), within lunation",309,68,55,-0.0167,0.0406,-0.0976,0.0643,0.72,0.1279
+"log transients on storm indicator (peak Kp >= 5), within lunation",309,68,32,0.0262,0.1096,-0.1926,0.245,0.814,0.3065

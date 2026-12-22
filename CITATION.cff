@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite these research notes and identify the commit you used."
+title: "Plate Transient Checks. Dates and claims about 1950s sky-survey plates"
+type: software
+authors:
+  - family-names: Mercer
+    given-names: Anthony
+date-released: 2026-12-21
+repository-code: "https://github.com/anthonymerx/plate-transient-checks"
+license: MIT

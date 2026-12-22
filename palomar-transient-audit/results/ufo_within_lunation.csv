@@ -1,0 +1,22 @@
+test,nights,lunations,informative_lunations,slope,se_clustered,ci_low,ci_high,p_perm,detectable_80
+"PRIMARY log(1+reports), same evening",307,67,56,0.1634,0.0942,-0.0247,0.3515,0.0604,0.244
+"raw report count, same evening",307,67,56,0.035,0.0204,-0.0057,0.0758,0.075,0.0551
+"any report, same evening",307,67,16,0.0329,0.1454,-0.2574,0.3233,0.8463,0.464
+"log(1+reports), report date = evening -3 d",306,67,55,0.0113,0.0847,-0.1578,0.1804,0.8915,0.2357
+"log(1+reports), report date = evening -2 d",306,67,57,-0.0544,0.0811,-0.2165,0.1076,0.4949,0.2222
+"log(1+reports), report date = evening -1 d",307,67,55,0.0394,0.1046,-0.1693,0.2482,0.6645,0.251
+"log(1+reports), report date = evening +1 d",307,67,56,0.03,0.0949,-0.1594,0.2194,0.735,0.2442
+"log(1+reports), report date = evening +2 d",306,66,56,0.0223,0.0971,-0.1718,0.2163,0.8196,0.2695
+"log(1+reports), report date = evening +3 d",306,66,55,-0.0979,0.0963,-0.2902,0.0943,0.3652,0.3005
+"log(1+reports), published date labels",309,67,56,0.1391,0.0982,-0.057,0.3353,0.1069,0.2408
+"log(1+reports), transients within 2 deg of plate centre (log(1+n))",307,67,56,0.1132,0.0786,-0.0438,0.2702,0.1869,0.2392
+"log(1+reports), transients score at least 0.5 (log(1+n))",307,67,56,0.2556,0.1316,-0.0071,0.5183,0.0459,0.3605
+"log(1+reports), without 1949",304,65,55,0.1552,0.0939,-0.0324,0.3428,0.0792,0.2472
+"log(1+reports), without 1950",266,59,50,0.1635,0.1023,-0.0413,0.3684,0.0819,0.2629
+"log(1+reports), without 1951",267,57,48,0.1902,0.1094,-0.0289,0.4093,0.0307,0.2483
+"log(1+reports), without 1952",278,59,50,0.1591,0.0974,-0.0359,0.3541,0.0786,0.2519
+"log(1+reports), without 1953",242,55,44,0.1713,0.1028,-0.0348,0.3773,0.0961,0.2875
+"log(1+reports), without 1954",240,55,44,0.1389,0.1108,-0.0832,0.361,0.159,0.2751
+"log(1+reports), without 1955",256,58,48,0.1409,0.1039,-0.0671,0.3489,0.172,0.2873
+"log(1+reports), without 1956",297,63,54,0.1786,0.0933,-0.008,0.3651,0.042,0.2454
+"log(1+reports), without 1957",306,66,56,0.1634,0.0941,-0.0245,0.3513,0.0609,0.2451

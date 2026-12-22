@@ -1,0 +1,7 @@
+isolation,storms,outcome,recovery_days,quiet_days,mean_recovery,mean_quiet,ratio,rank_sum_p
+no storm in the previous 25 days,6,transients per date,126,2150,103.222,33.41,3.09,0.00066
+no storm in the previous 25 days,6,"northern plate in the log (0/1), listed dates",126,2150,0.19,0.105,1.81,0.00145
+no storm in the previous 25 days,6,"northern plates per date, listed dates",126,2150,0.452,0.206,2.2,0.00082
+no storm within 25 days either side,0,transients per date,0,2718,,39.684,,
+no storm within 25 days either side,0,"northern plate in the log (0/1), listed dates",0,2718,,0.115,,
+no storm within 25 days either side,0,"northern plates per date, listed dates",0,2718,,0.237,,

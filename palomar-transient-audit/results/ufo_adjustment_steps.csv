@@ -1,0 +1,7 @@
+step,rho,nominal_p,nights
+published date labels,0.1384,0.0149,309
+corrected evening dates,0.1822,0.0013,307
++ number of plates,0.1992,0.0005,307
++ Galactic latitude of the fields,0.2961,0.0,307
++ calendar year,0.1645,0.0045,307
++ observing run (lunation) in place of year,0.0725,0.2641,307
