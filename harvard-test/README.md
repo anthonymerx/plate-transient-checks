@@ -2,7 +2,7 @@
 
 Harvard photographed the sky with several cameras at once for decades. A real flash of light must be on both plates of such a pair, a flaw only on one. This test looks for flashes on 4,815 pairs from 1911 to 1952. 378 of the pairs come from two places 38 kilometers apart, which would also give the distance of a flash.
 
-**Status: plan written, test plates still closed.** The [plan](PLAN.md) fixes plates, steps and statistics. On the 101 practice pairs that could be used, 148 points were on both plates. All are explained: galaxies, stars, four asteroids and the planet Neptune. At the rate that Busko reports for Hamburg, about 47 flashes would be expected there. Practice pairs do not count for the result.
+**Status: plan submitted, test plates still closed.** It is [proposal 34106](https://www.researchhub.com/proposal/34106/a-real-flash-is-on-both-plates-a-test-with-harvards-sky-patrol-1911-to-1952) on ResearchHub. The [plan](PLAN.md) fixes plates, steps and statistics. On the 101 practice pairs that could be used, 148 points were on both plates. All are explained: galaxies, stars, four asteroids and the planet Neptune. At the rate that Busko reports for Hamburg, about 47 flashes would be expected there. Practice pairs do not count for the result.
 
 ## Run it
 

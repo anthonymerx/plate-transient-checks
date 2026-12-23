@@ -1,6 +1,6 @@
 # Were pre-Sputnik flashes real? A two-lens test with the Lippert astrograph, 1914 to 1934
 
-Anthony Mercer, 22 December 2026. Plan for ResearchHub's Project Lost Light. All numbers were fixed before any test plate was used, except as stated in section 6.
+Anthony Mercer, 22 December 2026. Plan for ResearchHub's Project Lost Light, submitted there on 22 December 2026 as [proposal 34105](https://www.researchhub.com/proposal/34105/were-pre-sputnik-flashes-real-a-two-lens-test-with-the-lippert-astrograph-1914-to-1934). All numbers were fixed before any test plate was used, except as stated in section 6.
 
 ## 1. Abstract
 

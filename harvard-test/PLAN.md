@@ -1,6 +1,6 @@
 # A real flash is on both plates: a test with Harvard's sky patrol, 1911 to 1952
 
-Anthony Mercer, 22 December 2026. Plan for ResearchHub's Project Lost Light, not yet posted there. All numbers were fixed before any test plate was opened.
+Anthony Mercer, 22 December 2026. Plan for ResearchHub's Project Lost Light, submitted there on 22 December 2026 as [proposal 34106](https://www.researchhub.com/proposal/34106/a-real-flash-is-on-both-plates-a-test-with-harvards-sky-patrol-1911-to-1952). All numbers were fixed before any test plate was opened.
 
 ## 1. Abstract
 
@@ -77,6 +77,19 @@ For the 378 pairs we also look for partners shifted along the line that the cloc
 | H1 fails, limit below one hundredth of Busko's rate | Flashes like Busko's were at least a hundred times rarer over Harvard's stations, or those on the Hamburg plates are not flashes. |
 | H1 fails, limit above that | Undecided. |
 
+### If flashes are real, what could they be?
+
+A real flash need not be anything artificial. We fix now how we would tell the causes apart, so that the explanation is not picked afterwards. These checks are exploratory.
+
+| Cause | How it would show |
+| --- | --- |
+| Light in the upper air, such as a meteor flying at the camera | Pairs from one place show it if the cameras stood close together. Pairs from two places do not, because at 100 kilometers the shift is many degrees. So the rate differs between the two kinds of pairs. |
+| Something thousands of kilometers up, natural or not | Shifted points on the pairs from two places, which gives the distance. If it reflects sunlight, there is none inside Earth's shadow. |
+| Flare of a faint red star | A red star in Gaia lies within 5 arcseconds of the place on the sharp cutouts, more often than at eight places an arcminute away. |
+| A distant explosion such as a gamma-ray burst | No shift, no star, nothing on other nights. The brightest one known reached magnitude 5 [10]. They are rare, and our coverage equals the whole sky for only seven hours, so we expect none. |
+| An impact on the Moon or a planet, or a collision of asteroids | An impact is seen on the body it hits, not elsewhere in the sky. After a collision the asteroid stays bright for days and moves. |
+| Cosmic rays and other radiation | They mark each plate for itself, not the same place in the sky on two plates. That is what the chance count measures. |
+
 ### What the test cannot see
 
 - Flashes fainter than about magnitude 12 on an hour's exposure. Most of the Palomar spots are fainter.
@@ -144,8 +157,9 @@ No budget. About 16 GB of small scans at 4 seconds each, half a day, and about a
 2. Villarroel et al. 2025, [PASP 137, 104504](https://doi.org/10.1088/1538-3873/ae0afe).
 3. Watters et al. 2026, [arXiv 2601.21946](https://arxiv.org/abs/2601.21946).
 4. Hill 2026, [doi:10.5281/zenodo.24090376](https://doi.org/10.5281/zenodo.24090376).
-5. Mercer 2026, [two-lens test](https://github.com/anthonymerx/plate-transient-checks/tree/main/two-lens-test).
+5. Mercer 2026, [ResearchHub proposal 34105](https://www.researchhub.com/proposal/34105).
 6. Shaya 2026, [ResearchHub proposal 33100](https://www.researchhub.com/proposal/33100).
 7. Mitra 2026, [ResearchHub proposal 33967](https://www.researchhub.com/proposal/33967).
 8. Ayers 2026, [ResearchHub proposal 34073](https://www.researchhub.com/proposal/34073).
 9. DASCH DR7, [dasch.cfa.harvard.edu](https://dasch.cfa.harvard.edu/dr7/).
+10. Racusin et al. 2008, [Nature 455, 183](https://doi.org/10.1038/nature07270).
