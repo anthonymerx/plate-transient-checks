@@ -19,7 +19,7 @@ The rules were set on these pairs, so they are not the result.
 
 ## Test plates stay closed
 
-`fetch_sources.py` refuses the 80 test pairs until the plan is posted and its address is in `PLAN-POSTED.txt`. `download.py` has been storing their detections since 22 December 2026, after the plan was submitted and before ResearchHub made its page public. It does not open them, and every step that reads them stays locked.
+`fetch_sources.py` refuses the 80 test pairs until the plan is posted and its address is in `PLAN-POSTED.txt`. `download.py` has been storing their detections since 22 December 2026, after the plan was submitted and before ResearchHub made its page public. It does not open them, and every step that reads them stays locked. `fetch_gaia_irsa.py` gets the star lists from IRSA, because the queue at GAVO stood still on 23 December 2026. On two practice fields both give the same 157,233 stars, with places equal to 0.1 milliarcseconds.
 
 ## Reproduce
 
