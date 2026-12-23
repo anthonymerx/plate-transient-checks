@@ -23,6 +23,8 @@ python recall.py tuning     # are real asteroids found?
 
 `match.py`, `vet.py`, `cutouts.py` and `verdict.py` also take `wrong-tuning`, the control with plates of different nights. `fetch.py test` and the other steps refuse the test plates until `PLAN-POSTED.txt` holds the public address of the plan.
 
+`download.py` has been storing the scans of the test plates since 22 December 2026, after the plan was submitted and before ResearchHub made its page public. It does not open them, and every step that reads them stays locked.
+
 The lists are frozen: `sha256sum -c frozen.sha256`. `pairs.py`, `sample.py`, `sites.py`, `plate_sites.py` and `wrong_nights.py` made them from plate records. `pairs.py` needs a table of 630,000 plate records that is not in this repository.
 
 Tests: `python -m pytest test_harvard.py`
