@@ -5,3 +5,6 @@ palomar-transient-audit/data/raw/
 two-lens-test/data/*
 !two-lens-test/data/plates.csv
 !two-lens-test/data/solutions.csv
+harvard-test/data/*
+!harvard-test/data/sites.csv
+harvard-test/results/*-blind/

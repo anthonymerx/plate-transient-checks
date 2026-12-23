@@ -1,0 +1,9 @@
+pair,body,V,found,counted,arcsec,known_light,mag_a,mag_b,limit
+mc25178-md25178,10 Hygiea (A849 GA),11.309,True,True,4.0,99.0,11.4,11.2,12.0
+rl01490-rh07875,433 Eros (A898 PA),9.687,False,False,,12.8,10.2,9.9,12.0
+bm00746-rh07986,92 Undina (A867 NA),11.431,False,False,,11.0,10.5,9.9,12.0
+bm01303-i56838,Neptune (899),7.852,True,True,7.0,14.0,7.9,9.3,12.0
+bm01303-i56838,124 Alkeste (A872 QA),11.932,False,False,,99.0,,11.8,12.0
+bm01304-i56839,13 Egeria (A850 VA),10.432,True,True,2.0,99.0,10.6,9.9,12.0
+bm01305-i56840,23 Thalia (A852 XA),10.112,True,True,15.0,13.7,10.0,10.3,12.0
+ir04183-bm02749,28 Bellona (A854 EA),11.499,True,True,1.0,13.4,11.3,11.3,12.0
