@@ -25,7 +25,10 @@ def ask(adql, tries=4):
         try:
             request = urllib.request.Request(g.IRSA, urllib.parse.urlencode(form).encode(), {"User-Agent": "plate-records"})
             with urllib.request.urlopen(request, timeout=900) as r:
-                return pd.read_csv(io.BytesIO(r.read()))
+                data = r.read()
+            if data[:1] == b"<":        # an error comes as an ordinary page
+                raise OSError(data[-600:].decode(errors="replace")[:200])
+            return pd.read_csv(io.BytesIO(data))
         except (OSError, pd.errors.ParserError) as error:
             print("  again:", error, file=sys.stderr, flush=True)
             time.sleep(30*(k+1))
@@ -44,6 +47,47 @@ def stars(ra, dec, half):
     if len(t) != n or t.source_id.nunique() != n:
         raise SystemExit(f"{len(t)} rows instead of {n}")
     return t
+
+
+def direction(ra, dec):
+    ra, dec = np.radians(ra), np.radians(dec)
+    return np.stack([np.cos(dec)*np.cos(ra), np.cos(dec)*np.sin(ra), np.sin(dec)], -1)
+
+
+def part(a, d, small):
+    """A small circle from GAVO's direct queries, which allow 25 seconds each. IRSA does not finish crowded fields."""
+    where = f"FROM gaia.dr3lite WHERE DISTANCE(ra,dec,{a:.5f},{d:.5f}) < {small:.3f} AND phot_g_mean_mag < {g.FAINT}"
+    for k in range(8):
+        try:
+            data = g.ask(g.GAVO+"sync", "SELECT source_id,ra,dec,pmra,pmdec,phot_g_mean_mag "+where, MAXREC=g.MOST)[1]
+            count = g.ask(g.GAVO+"sync", "SELECT COUNT(*) AS n "+where)[1]
+            t, n = pd.read_csv(io.BytesIO(data)), int(pd.read_csv(io.BytesIO(count)).iloc[0, 0])
+            if len(t) == n:
+                return t
+        except (ValueError, KeyError, pd.errors.ParserError):
+            pass
+        time.sleep(10*(k+1))
+    raise SystemExit(f"no complete answer for a part at {a:.2f} {d:.2f}")
+
+
+def stars_in_parts(ra, dec, half, small=1.):
+    """The same list for fields near the Milky Way, put together from overlapping circles that the service can finish."""
+    reach, v = half*g.REACH, direction(ra, dec)
+    east = np.array([-np.sin(np.radians(ra)), np.cos(np.radians(ra)), 0.])
+    north = np.cross(v, east)
+    step, parts = small*1.7, []         # less than the square root of 3, so that a net of triangles leaves no gap
+    rows = int(reach/(step*.866))+2
+    for i in range(-rows, rows+1):
+        for j in range(-rows-1, rows+2):
+            x, y = (j+(i % 2)/2)*step, i*step*.866
+            r = np.radians(np.hypot(x, y))
+            if np.degrees(r) > reach+small:
+                continue
+            w = v*np.cos(r)+(east*x+north*y)/max(np.hypot(x, y), 1e-9)*np.sin(r)
+            a, d = np.degrees(np.arctan2(w[1], w[0])) % 360, np.degrees(np.arcsin(w[2]))
+            parts.append(part(a, d, small))
+    t = pd.concat(parts).drop_duplicates("source_id")
+    return t[direction(t.ra.to_numpy(), t.dec.to_numpy())@direction(round(ra, 5), round(dec, 5)) > np.cos(np.radians(round(reach, 3)))].reset_index(drop=True)
 
 
 def moved(t, year):
@@ -67,9 +111,11 @@ def fields(name):
 if __name__ == "__main__":
     if sys.argv[1] == "check":
         for pair, ra, dec, half, year in fields("tuning"):
-            if pair not in ("277-276", "362-363"):
+            how = {"277-276": stars, "362-363": stars, "213-214": stars_in_parts}.get(pair)
+            if how is None or (len(sys.argv) > 2 and pair != sys.argv[2]):
                 continue
-            old, new = g.load(pair).sort_values("id"), pd.DataFrame(moved(stars(ra, dec, half), year)).sort_values("id")
+            old, new = g.load(pair).sort_values("id"), pd.DataFrame(moved(how(ra, dec, half), year)).sort_values("id")
+            print(pair, "only at GAVO:", len(set(old.id)-set(new.id)), "only at IRSA:", len(set(new.id)-set(old.id)), flush=True)
             same = len(old) == len(new) and (old.id.to_numpy() == new.id.to_numpy()).all()
             print(pair, len(old), len(new), "same stars:", same, end=" ")
             if same:
@@ -78,13 +124,13 @@ if __name__ == "__main__":
             print(flush=True)
     else:
         every = list(fields(sys.argv[1]))
-        for turn in range(3):
+        for turn in range(int(sys.argv[2]) if len(sys.argv) > 2 else 0, 3):      # start with 1 to go straight to the parts
             for pair, ra, dec, half, year in every:
                 try:
                     if not g.galaxies_of(pair).exists():
                         g.fetch_galaxies(pair, ra, dec, half)
                     if not g.path_of(pair).exists():
-                        t = stars(ra, dec, half)
+                        t = (stars if turn == 0 else stars_in_parts)(ra, dec, half)
                         g.path_of(pair).parent.mkdir(parents=True, exist_ok=True)
                         np.savez_compressed(g.path_of(pair), **moved(t, year))
                         print(time.strftime("%d %b %H:%M"), pair, len(t), "stars", flush=True)
